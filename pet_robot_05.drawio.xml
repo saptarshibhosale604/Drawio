@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron">
+  <diagram name="Pet Robot" id="pet-robot-diagram">
+    <mxGraphModel dx="1373" dy="899" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="3000" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g_sensors" parent="1" style="swimlane;startSize=30;fillColor=none;strokeColor=#aaaaaa;fontColor=#333333;fontSize=11;fontStyle=1;fontFamily=Georgia;dashed=1;" value="SENSORS" vertex="1">
+          <mxGeometry height="420" width="160" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="g_sensors" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="ultrasonic sensor" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="g_sensors" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="touch sensor" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="g_sensors" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="mic" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="g_sensors" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="battery voltage sensor" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="g_sensors" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="gyro" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" parent="g_sensors" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="time passed" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" parent="g_sensors" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="rtc" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="s8" parent="g_sensors" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="camera module" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="g_events" parent="1" style="swimlane;startSize=30;fillColor=none;strokeColor=#aaaaaa;fontColor=#333333;fontSize=11;fontStyle=1;fontFamily=Georgia;dashed=1;" value="EVENTS" vertex="1">
+          <mxGeometry height="420" width="160" x="280" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="g_events" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="idle" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="g_events" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="touched" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" parent="g_events" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="loud noise" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" parent="g_events" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="obstacle near" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" parent="g_events" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="low battery" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" parent="g_events" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="fall" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" parent="g_events" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="time of the day evening/night" vertex="1">
+          <mxGeometry height="40" width="120" x="20" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" parent="g_events" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="charging" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="g_vision" parent="1" style="swimlane;startSize=30;fillColor=none;strokeColor=#aaaaaa;fontColor=#333333;fontSize=11;fontStyle=1;fontFamily=Georgia;dashed=1;" value="VISION EVENTS" vertex="1">
+          <mxGeometry height="193" width="160" x="280" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" parent="g_vision" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="new object" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" parent="g_vision" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="known object" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" parent="g_vision" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="human seen" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="g_memory" parent="1" style="swimlane;startSize=30;fillColor=none;strokeColor=#aaaaaa;fontColor=#333333;fontSize=11;fontStyle=1;fontFamily=Georgia;dashed=1;" value="MEMORY" vertex="1">
+          <mxGeometry height="170" width="160" x="280" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" parent="g_memory" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="idle" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="g_memory" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="touched" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" parent="g_memory" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="loud noise" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="g_emotions" parent="1" style="swimlane;startSize=30;fillColor=none;strokeColor=#aaaaaa;fontColor=#333333;fontSize=11;fontStyle=1;fontFamily=Georgia;dashed=1;" value="EMOTIONS" vertex="1">
+          <mxGeometry height="560" width="160" x="540" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="em1" parent="g_emotions" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="attachment" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="em2" parent="g_emotions" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="energy" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="111" as="geometry" />
+        </mxCell>
+        <mxCell id="em3" parent="g_emotions" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="fear" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="em4" parent="g_emotions" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="curiosity" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="234" as="geometry" />
+        </mxCell>
+        <mxCell id="em5" parent="g_emotions" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="boredom" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="296" as="geometry" />
+        </mxCell>
+        <mxCell id="em6" parent="g_emotions" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="happiness" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="357" as="geometry" />
+        </mxCell>
+        <mxCell id="em7" parent="g_emotions" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="loneliness" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="419" as="geometry" />
+        </mxCell>
+        <mxCell id="em8" parent="g_emotions" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="excitement" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="g_personality" parent="1" style="swimlane;startSize=30;fillColor=none;strokeColor=#aaaaaa;fontColor=#333333;fontSize=11;fontStyle=1;fontFamily=Georgia;dashed=1;" value="PERSONALITY" vertex="1">
+          <mxGeometry height="200" width="160" x="540" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="g_personality" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="attachment" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="g_personality" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="energy" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="g_personality" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="fear" vertex="1">
+          <mxGeometry height="36" width="120" x="20" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="g_hw" parent="1" style="swimlane;startSize=30;fillColor=none;strokeColor=#aaaaaa;fontColor=#333333;fontSize=11;fontStyle=1;fontFamily=Georgia;dashed=1;" value="HARDWARE OUTPUT" vertex="1">
+          <mxGeometry height="420" width="170" x="1060" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hw1" parent="g_hw" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="speaker" vertex="1">
+          <mxGeometry height="36" width="130" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hw2" parent="g_hw" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="display eye expressions" vertex="1">
+          <mxGeometry height="40" width="130" x="20" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="hw3" parent="g_hw" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="leg wheels motors" vertex="1">
+          <mxGeometry height="40" width="130" x="20" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="hw4" parent="g_hw" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a2557;fontColor=#ffffff;strokeColor=none;fontSize=11;fontFamily=Georgia;" value="speed increment" vertex="1">
+          <mxGeometry height="36" width="130" x="20" y="370" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
